@@ -4,7 +4,9 @@
 
 #include <windows.h>
 
+#include "Ascii.h"
 #include "Common.h"
+
 #include "Resource.h"
 
 #define MAIN_WINDOW_CLASS_NAME													"Main Minimal Window Class"
